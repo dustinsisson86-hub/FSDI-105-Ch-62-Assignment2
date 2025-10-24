@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--bootstrap css-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <!--mystyle css-->
+    <link rel="stylesheet" href="style/mystyle.css">
+
+    <title>Pet Salon Registration</title>
+</head>
+<body>
+    <!--Navigation Bar-->
+ <nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container-fluid">
+    <!--links to html-->
+    <a class="navbar-brand" href="registration.html">Pet Salon</a>
+    <!--mobile toggle button-->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <!--nqavigation links-->
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link " aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" href="registration.html">Registration</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="services.html">Services</a>
+        </li>
+        
+      </ul>
+      <button id="darkModeToggle" class="btn btn-outline-dark ms-auto">
+    <i class="fas fa-moon"></i> Dark Mode
+  </button>
+    </div>
+  </div>
+</nav>
+
+ <!--main content area-->
+<main class="container mt-4">
+  <!--page heading-->
+  <h1>Register a Pet</h1>
+<!-- Display total registered pets -->
+<div class="alert alert-info">
+  <strong>Total Pets Registered:</strong> <span id="pet-count">0</span>
+</div>
+
+<!-- Pet Display Table -->
+<table class="table table-striped table-bordered mt-3">
+  <thead class="table-dark">
+    <tr>
+      <th>Name</th>
+      <th>Age</th>
+      <th>Gender</th>
+      <th>Breed</th>
+      <th>Service</th>
+      <th>Type</th>
+    </tr>
+  </thead>
+  <tbody id="pet-table-body">
+    <!-- Rows will be added by JavaScript -->
+  </tbody>
+</table>
+
+<!-- Displays average age -->
+<div class="alert alert-secondary">
+  <strong>Average Pet Age:</strong> <span id="average-age">0</span>
+</div>
+
+<!--pet registration form-->
+<form id="pet-form" class="mb-4">
+
+<!--pet name input-->
+  <div class="mb-2">
+    <input type="text" id="name" class="form-control" placeholder="Pet Name" required />
+  </div>
+
+  <!--pet age input-->
+  <div class="mb-2">
+    <input type="number" id="age" class="form-control" placeholder="Age" required />
+  </div>
+
+  <!--gender dropdown-->
+  <div class="mb-2">
+    <select id="gender" class="form-select" required>
+    <option value="">Select Gender</option>
+    <option value="Male">Male</option>
+    <option value="Female">Female</option>
+  </select>
+  </div>
+
+  <!--breed input-->
+  <div class="mb-2">
+    <input type="text" id="breed" class="form-control" placeholder="Breed" required />
+  </div>
+
+  <!--service dropdown-->
+  <div class="mb-2">
+    <select id="service" class="form-select" required>
+    <option value="">Select Service</option>
+    <option value="Grooming">Grooming</option>
+    <option value="Nail Trim">Nail Trim</option>
+    <option value="Bath">Bath</option>
+    <option value="Vaccination">Vaccination</option>
+  </select>
+  </div>
+
+<!--type dropdown-->
+  <div class="mb-2">
+    <select id="type" class="form-select" required>
+      <option value="">Select Type</option>
+      <option value="Dog">Dog</option>
+      <option value="Cat">Cat</option>
+      <option value="Bird">Bird</option>
+    </select>
+  </div>
+
+  <!-- register button-->
+  <button type="submit" class="btn btn-primary">Register Pet</button>
+</form>
+
+  
+  
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+ 
+  <script src="scripts/registration.js"></script>
+</body>
+</html>

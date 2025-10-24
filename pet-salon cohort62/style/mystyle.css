@@ -1,0 +1,126 @@
+
+h1, h2, h3 {
+  color: #e41717;
+}
+
+.navbar {
+  border-bottom: 2px solid #f08080;
+}
+
+.btn-primary {
+  background-color: teal;
+  border: none;
+}
+
+.list-group-item {
+  background-color: #fff;
+  border-left: 5px solid #f08080;
+}
+
+/*salon background*/
+
+body {
+  background-image: url('../images/salon\ img.webp'); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+main {
+  background-color: rgba(255, 255, 255, 0.85); 
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2); 
+}
+/* review section*/
+.testimonials{
+  padding:20px;
+  background-color:lightgray;
+}
+.review-card{
+  border:1px solid lightgray;
+  box-shadow:0 4px 8px rgb(184, 28, 28) ;
+  padding: 20px;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background-color: #fff;
+}
+
+
+.review-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  background-color: #fdf6f0; /* soft warm tone */
+}
+
+.rating i{
+  color: gold;
+  margin-right: 2px;
+  font-size: 1.2rem;
+}
+
+form label, form input, form select, form button {
+  margin-bottom: 10px;
+}
+
+#registerBtn {
+  background-color:teal;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+#registerBtn:hover {
+  background-color: rgb(60, 71, 223);
+}
+
+#serviceForm{
+  margin: 0 auto;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/*dark mode style*/
+
+body.dark-mode{
+  background-color: #121212;
+  color: #f0f0f0;
+}
+
+.card.dark-mode{
+  background-color: #1e1e1e;
+  border: 1px solid #444;
+}
+
+input.dark-mode, textarea.dark-mode{
+  background-color: #2a2a2a;
+  color: #f0f0f0;
+  border: 1px solid #555;
+}
+.review-card.dark-mode {
+  background-color: #1e1e1e;
+  color: #f0f0f0;
+  border: 1px solid #444;
+}
+
+.navbar.dark-mode {
+  background-color: #1c1c1c;
+}
+
+
+
+main.dark-mode {
+  background-color: rgba(30, 30, 30, 0.85);
+}
+
+.testimonials.dark-mode {
+  background-color: #2a2a2a;
+}
+
+h1.dark-mode, h2.dark-mode, h3.dark-mode, p.dark-mode, span.dark-mode {
+  color: #f0f0f0;
+}
+
